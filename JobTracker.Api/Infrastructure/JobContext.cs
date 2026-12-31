@@ -13,6 +13,7 @@ public class JobContext(DbContextOptions<JobContext> options) : DbContext(option
         job.Property(x => x.Company).HasMaxLength(200);
         job.Property(x => x.Position).HasMaxLength(200);
         job.Property(x => x.Status).HasConversion<string>().HasMaxLength(32);
+
     }
 }
 
